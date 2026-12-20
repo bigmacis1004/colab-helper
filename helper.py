@@ -58,4 +58,3 @@ def generate(question):
 def show(question):
     code = generate(question)
     print(code)
-    return code
